@@ -13,7 +13,7 @@
     <kbd>CSS</kbd>
     <br><br>
     ~
-    <a href="building small projects · learning by shipping">linkedin</a>
+    <a href="https://www.linkedin.com/in/ofabiome/">linkedin</a>
     ·
     <a href="https://x.com/ofabiodev">x</a>
     ·
