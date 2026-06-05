@@ -1,19 +1,24 @@
-## Hi there 👋
-Mostly building, sometimes breaking, always learning.
-<div align="left">
-  <img height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" />
-  <img width="10" />
-  <img height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" />
-  <img width="10" />
-  <img height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" />
-  <img width="10" />
-  <img height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/go/go-original-wordmark.svg" />
-  <img width="10" />
-  <img height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" />
-  <img width="10" />
-  <img height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg" />
-  <img width="10" />
-  <img height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" />
-  <img width="10" />
-  <img height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" />
-</div>
+<p align="center">
+  <samp>
+    <br>
+    Hi there!
+    <br><br>
+    building, breaking, learning, shipping
+    <br><br>
+    <kbd>Go</kbd>
+    <kbd>Typescript</kbd>
+    <kbd>Python</kbd>
+    <kbd>React</kbd>
+    <kbd>HTML</kbd>
+    <kbd>CSS</kbd>
+    <br><br>
+    ~
+    <a href="building small projects · learning by shipping">linkedin</a>
+    ·
+    <a href="https://x.com/ofabiodev">x</a>
+    ·
+    <a href="mailto:ofabio.me@gmail.com">email</a>
+    ~
+    <br>
+  </samp>
+</p>
